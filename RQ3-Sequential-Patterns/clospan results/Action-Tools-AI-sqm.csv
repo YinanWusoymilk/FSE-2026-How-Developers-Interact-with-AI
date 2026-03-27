@@ -1,0 +1,61 @@
+Pattern,Support
+Reading and Comprehension-Not using any tools -> -1,51
+Reading and Comprehension-Not using any tools -> Reading and Comprehension-Search Engine -> -1,12
+Reading and Comprehension-Not using any tools -> Accepting the results returned by supporting tools-IDE -> -1,10
+Reading and Comprehension-Not using any tools -> Editing Existing Code-IDE -> -1,22
+Reading and Comprehension-Not using any tools -> Writing New Code-IDE -> -1,24
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> -1,30
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Writing New Code-IDE -> -1,11
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Crafting Query/Prompt-AI Tools -> -1,16
+Waiting-Not using any tools -> -1,13
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Executing the Code-IDE -> -1,11
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Accepting the results returned by supporting tools-AI Tools -> -1,10
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Reading and Comprehension-AI Tools -> -1,10
+Reading and Comprehension-Not using any tools -> Crafting Query/Prompt-AI Tools -> Editing Query/Prompt-AI Tools -> -1,10
+Reading and Comprehension-Not using any tools -> Rejecting the results returned by supporting tools-AI Tools -> -1,10
+Reading and Comprehension-Not using any tools -> Reading and Comprehension-IDE -> -1,14
+Reading and Comprehension-Not using any tools -> Executing the Code-IDE -> -1,22
+Reading and Comprehension-Not using any tools -> Reading and Comprehension-Not using any tools -> -1,25
+Reading and Comprehension-Not using any tools -> Executing the Code-AI Tools -> -1,10
+Reading and Comprehension-Not using any tools -> Reading and Comprehension-Proprietary Developer Platform -> -1,10
+Reading and Comprehension-Not using any tools -> Accepting the results returned by supporting tools-AI Tools -> -1,26
+Reading and Comprehension-Not using any tools -> Writing New Code-AI Tools -> -1,14
+Reading and Comprehension-Not using any tools -> Editing Existing Code-AI Tools -> -1,12
+Reading and Comprehension-Not using any tools -> Refining the results returned by supporting tools-AI Tools -> -1,16
+Reading and Comprehension-Not using any tools -> Reading and Comprehension-AI Tools -> -1,23
+Reading and Comprehension-Not using any tools -> Editing Query/Prompt-AI Tools -> -1,14
+Configuration-Proprietary Developer Platform -> -1,13
+Reading and Comprehension-Search Engine -> -1,20
+Reading and Comprehension-Search Engine -> Crafting Query/Prompt-AI Tools -> -1,10
+Crafting Query/Prompt-AI Tools -> -1,44
+Crafting Query/Prompt-AI Tools -> Editing Existing Code-IDE -> -1,13
+Crafting Query/Prompt-AI Tools -> Writing New Code-IDE -> -1,13
+Crafting Query/Prompt-AI Tools -> Crafting Query/Prompt-AI Tools -> -1,24
+Crafting Query/Prompt-AI Tools -> Executing the Code-IDE -> -1,17
+Crafting Query/Prompt-AI Tools -> Reading and Comprehension-Not using any tools -> -1,10
+Crafting Query/Prompt-AI Tools -> Accepting the results returned by supporting tools-AI Tools -> -1,19
+Crafting Query/Prompt-AI Tools -> Writing New Code-AI Tools -> -1,10
+Crafting Query/Prompt-AI Tools -> Reading and Comprehension-AI Tools -> -1,17
+Crafting Query/Prompt-AI Tools -> Editing Query/Prompt-AI Tools -> -1,14
+Accepting the results returned by supporting tools-AI Tools -> -1,42
+Accepting the results returned by supporting tools-AI Tools -> Crafting Query/Prompt-AI Tools -> -1,14
+Accepting the results returned by supporting tools-AI Tools -> Executing the Code-IDE -> -1,12
+Accepting the results returned by supporting tools-AI Tools -> Accepting the results returned by supporting tools-AI Tools -> -1,15
+Waiting-IDE -> -1,12
+Accepting the results returned by supporting tools-AI Tools -> Reading and Comprehension-AI Tools -> -1,10
+Editing Query/Prompt-AI Tools -> -1,18
+Editing Existing Code-IDE -> -1,29
+Executing the Code-IDE -> -1,33
+Writing New Code-IDE -> -1,30
+Reading and Comprehension-AI Tools -> -1,35
+Accepting the results returned by supporting tools-IDE -> -1,13
+Reading and Comprehension-IDE -> -1,22
+Running Tests-IDE -> -1,12
+Reading and Comprehension-Proprietary Developer Platform -> -1,15
+Refining the results returned by supporting tools-AI Tools -> -1,21
+Rejecting the results returned by supporting tools-AI Tools -> -1,13
+Editing Existing Code-AI Tools -> -1,16
+Writing New Code-AI Tools -> -1,23
+Waiting-AI Tools -> -1,11
+Executing the Code-AI Tools -> -1,15
+Executing the Code-Database Tools -> -1,11

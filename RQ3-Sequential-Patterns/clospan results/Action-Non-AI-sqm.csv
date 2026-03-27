@@ -1,0 +1,39 @@
+Pattern,Support
+Waiting -> -1,9
+Waiting -> Reading and Comprehension -> -1,6
+Waiting -> Reading and Comprehension -> Reading and Comprehension -> -1,5
+Waiting -> Reading and Comprehension -> Accepting the results returned by supporting tools -> Reading and Comprehension -> -1,3
+Waiting -> Reading and Comprehension -> Accepting the results returned by supporting tools -> Writing New Code -> -1,3
+Waiting -> Editing Existing Code -> -1,2
+Reading and Comprehension -> Writing New Code -> Reading and Comprehension -> -1,3
+Waiting -> Reading and Comprehension -> Accepting the results returned by supporting tools -> Writing New Code -> Writing New Code -> -1,2
+Reading and Comprehension -> Running Tests -> -1,2
+Waiting -> Reading and Comprehension -> Crafting Query/Prompt -> -1,2
+Waiting -> Writing New Code -> -1,4
+Waiting -> Reading and Comprehension -> Waiting -> -1,3
+Configuration -> Reading and Comprehension -> -1,3
+Waiting -> Executing the Code -> -1,2
+Waiting -> Waiting -> -1,4
+Reading and Comprehension -> -1,13
+Reading and Comprehension -> Reading and Comprehension -> -1,11
+Reading and Comprehension -> Writing New Code -> -1,8
+Editing Existing Code -> -1,7
+Reading and Comprehension -> Writing New Code -> Writing New Code -> -1,3
+Watching Program Status -> -1,2
+Reading and Comprehension -> Writing New Code -> Executing the Code -> Reading and Comprehension -> -1,2
+Reading and Comprehension -> Writing New Code -> Executing the Code -> Editing Existing Code -> -1,2
+Reading and Comprehension -> Executing the Code -> Reading and Comprehension -> -1,4
+Reading and Comprehension -> Editing Existing Code -> -1,6
+Reading and Comprehension -> Accepting the results returned by supporting tools -> -1,4
+Writing New Code -> Writing New Code -> -1,4
+Reading and Comprehension -> Crafting Query/Prompt -> -1,3
+Reading and Comprehension -> Configuration -> -1,3
+Reading and Comprehension -> Configuration -> Reading and Comprehension -> -1,2
+Reading and Comprehension -> Configuration -> Configuration -> -1,2
+Reading and Comprehension -> Waiting -> -1,4
+Writing New Code -> -1,11
+Writing New Code -> Reading and Comprehension -> -1,4
+Writing New Code -> Configuration -> -1,2
+Configuration -> -1,9
+Executing the Code -> -1,6
+Search -> -1,2

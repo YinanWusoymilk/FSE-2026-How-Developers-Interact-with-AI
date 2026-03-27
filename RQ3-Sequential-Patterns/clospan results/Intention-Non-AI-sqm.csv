@@ -1,0 +1,95 @@
+Pattern,Support
+To Understand Context -> -1,57
+To Understand Context -> Do Nothing -> -1,19
+To Understand Context -> To Clarify Requirements/ Ambiguities -> -1,37
+To Understand Context -> To Clarify Requirements/ Ambiguities -> To Evaluate Suggestions -> -1,10
+To Understand Context -> To Clarify Requirements/ Ambiguities -> To Implement Code -> -1,12
+To Understand Context -> To Clarify Requirements/ Ambiguities -> To Design/Plan New Code -> -1,12
+To Set Up Project Environment -> To Clarify Requirements/ Ambiguities -> -1,12
+To Understand Context -> To Clarify Requirements/ Ambiguities -> To Resolve Errors -> -1,15
+To Understand Context -> To Clarify Requirements/ Ambiguities -> To Verify Existing Code -> -1,10
+To Understand Context -> To Evaluate Suggestions -> -1,31
+To Understand Context -> To Evaluate Suggestions -> To Evaluate Suggestions -> -1,10
+To Understand Context -> To Evaluate Suggestions -> To Implement Code -> -1,10
+To Understand Context -> To Evaluate Suggestions -> To Design/Plan New Code -> -1,10
+To Clarify Requirements/ Ambiguities -> To Explore Alternative Solutions -> -1,10
+To Understand Context -> To Evaluate Suggestions -> To Verify Existing Code -> -1,11
+To Understand Context -> To Implement Code -> -1,44
+To Understand Context -> To Implement Code -> To Implement Code -> -1,20
+To Understand Context -> To Implement Code -> To Design/Plan New Code -> -1,11
+To Understand Context -> To Implement Code -> To Resolve Errors -> -1,15
+To Understand Context -> To Implement Code -> To Verify Existing Code -> -1,16
+To Understand Context -> To Implement Code -> To Understand Context -> -1,11
+To Understand Context -> To Explore Alternative Solutions -> -1,30
+To Understand Context -> To Set Up Project Environment -> -1,21
+To Understand Context -> To Design/Plan New Code -> -1,41
+To Understand Context -> To Design/Plan New Code -> Do Nothing -> -1,10
+To Understand Context -> To Design/Plan New Code -> To Clarify Requirements/ Ambiguities -> -1,12
+To Understand Context -> To Design/Plan New Code -> To Evaluate Suggestions -> -1,14
+To Understand Context -> To Design/Plan New Code -> To Implement Code -> -1,20
+To Understand Context -> To Design/Plan New Code -> To Explore Alternative Solutions -> -1,12
+To Understand Context -> To Design/Plan New Code -> To Design/Plan New Code -> -1,19
+To Understand Context -> To Design/Plan New Code -> To Resolve Errors -> -1,20
+To Understand Context -> To Design/Plan New Code -> To Verify Existing Code -> -1,18
+To Design/Plan New Code -> To Clarify Requirements/ Ambiguities -> -1,16
+To Understand Context -> To Design/Plan New Code -> To Verify Existing Code -> To Verify Existing Code -> -1,10
+To Understand Context -> To Design/Plan New Code -> To Understand Context -> -1,12
+To Understand Context -> To Resolve Errors -> -1,38
+To Understand Context -> To Resolve Errors -> To Clarify Requirements/ Ambiguities -> -1,11
+To Clarify Requirements/ Ambiguities -> To Clarify Requirements/ Ambiguities -> -1,13
+To Understand Context -> To Resolve Errors -> To Implement Code -> -1,16
+To Understand Context -> To Resolve Errors -> To Resolve Errors -> -1,14
+To Understand Context -> To Resolve Errors -> To Verify Existing Code -> -1,13
+To Understand Context -> To Verify Existing Code -> -1,32
+To Understand Context -> To Verify Existing Code -> To Implement Code -> -1,10
+To Understand Context -> To Verify Existing Code -> To Verify Existing Code -> -1,13
+To Understand Context -> To Understand Context -> -1,33
+To Set Up Project Environment -> -1,29
+To Set Up Project Environment -> To Implement Code -> -1,12
+To Set Up Project Environment -> To Design/Plan New Code -> -1,12
+To Set Up Project Environment -> To Verify Existing Code -> -1,10
+To Clarify Requirements/ Ambiguities -> -1,48
+To Resolve Errors -> -1,45
+To Clarify Requirements/ Ambiguities -> To Evaluate Suggestions -> -1,14
+To Clarify Requirements/ Ambiguities -> To Implement Code -> -1,19
+To Clarify Requirements/ Ambiguities -> To Implement Code -> To Implement Code -> -1,10
+To Clarify Requirements/ Ambiguities -> To Design/Plan New Code -> To Implement Code -> -1,12
+To Clarify Requirements/ Ambiguities -> To Design/Plan New Code -> -1,19
+To Clarify Requirements/ Ambiguities -> To Resolve Errors -> -1,19
+To Clarify Requirements/ Ambiguities -> To Verify Existing Code -> -1,14
+To Clarify Requirements/ Ambiguities -> To Understand Context -> -1,12
+To Design/Plan New Code -> -1,53
+To Design/Plan New Code -> Do Nothing -> -1,13
+To Design/Plan New Code -> To Evaluate Suggestions -> -1,17
+To Design/Plan New Code -> To Implement Code -> -1,27
+To Design/Plan New Code -> To Implement Code -> To Implement Code -> -1,12
+To Design/Plan New Code -> To Implement Code -> To Verify Existing Code -> -1,11
+To Design/Plan New Code -> To Explore Alternative Solutions -> -1,14
+To Design/Plan New Code -> To Design/Plan New Code -> -1,25
+To Design/Plan New Code -> To Resolve Errors -> -1,25
+To Design/Plan New Code -> To Verify Existing Code -> -1,23
+To Design/Plan New Code -> To Verify Existing Code -> To Verify Existing Code -> -1,11
+To Design/Plan New Code -> To Understand Context -> -1,16
+To Evaluate Suggestions -> -1,38
+To Evaluate Suggestions -> To Implement Code -> -1,14
+To Evaluate Suggestions -> To Design/Plan New Code -> -1,15
+To Evaluate Suggestions -> To Verify Existing Code -> -1,13
+To Evaluate Suggestions -> To Understand Context -> -1,10
+To Resolve Errors -> To Clarify Requirements/ Ambiguities -> -1,12
+To Resolve Errors -> To Implement Code -> -1,17
+To Resolve Errors -> To Design/Plan New Code -> -1,10
+To Resolve Errors -> To Resolve Errors -> -1,16
+To Resolve Errors -> To Verify Existing Code -> -1,15
+To Implement Code -> -1,55
+To Implement Code -> To Clarify Requirements/ Ambiguities -> -1,10
+To Implement Code -> To Implement Code -> -1,24
+To Implement Code -> To Design/Plan New Code -> -1,16
+To Implement Code -> To Resolve Errors -> -1,19
+To Implement Code -> To Verify Existing Code -> -1,21
+To Implement Code -> To Understand Context -> -1,14
+To Verify Existing Code -> -1,39
+To Verify Existing Code -> To Implement Code -> -1,12
+To Verify Existing Code -> To Design/Plan New Code -> -1,11
+To Verify Existing Code -> To Verify Existing Code -> -1,15
+To Explore Alternative Solutions -> -1,35
+Do Nothing -> -1,24

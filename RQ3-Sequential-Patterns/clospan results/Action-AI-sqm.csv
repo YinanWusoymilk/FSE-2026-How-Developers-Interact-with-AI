@@ -1,0 +1,116 @@
+Pattern,Support
+Reading and Comprehension -> -1,60
+Reading and Comprehension -> Writing New Code -> -1,42
+Reading and Comprehension -> Writing New Code -> Writing New Code -> -1,11
+Reading and Comprehension -> Writing New Code -> Crafting Query/Prompt -> -1,8
+Reading and Comprehension -> Writing New Code -> Executing the Code -> -1,13
+Reading and Comprehension -> Executing the Code -> Reading and Comprehension -> -1,16
+Reading and Comprehension -> Writing New Code -> Accepting the results returned by supporting tools -> -1,9
+Reading and Comprehension -> Writing New Code -> Reading and Comprehension -> -1,13
+Reading and Comprehension -> Writing New Code -> Editing Existing Code -> -1,12
+Reading and Comprehension -> Crafting Query/Prompt -> -1,44
+Reading and Comprehension -> Crafting Query/Prompt -> Writing New Code -> -1,21
+Reading and Comprehension -> Crafting Query/Prompt -> Writing New Code -> Executing the Code -> -1,8
+Accepting the results returned by supporting tools -> Running Tests -> -1,11
+Reading and Comprehension -> Crafting Query/Prompt -> Writing New Code -> Editing Existing Code -> -1,7
+Reading and Comprehension -> Crafting Query/Prompt -> Writing New Code -> Reading and Comprehension -> -1,7
+Reading and Comprehension -> Configuration -> Writing New Code -> -1,11
+Reading and Comprehension -> Crafting Query/Prompt -> Crafting Query/Prompt -> -1,22
+Reading and Comprehension -> Crafting Query/Prompt -> Executing the Code -> -1,24
+Reading and Comprehension -> Crafting Query/Prompt -> Waiting -> -1,14
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> -1,21
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Writing New Code -> -1,7
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Crafting Query/Prompt -> -1,9
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Executing the Code -> -1,9
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Accepting the results returned by supporting tools -> -1,11
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Reading and Comprehension -> -1,8
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> Executing the Code -> -1,7
+Reading and Comprehension -> Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Editing Existing Code -> -1,8
+Reading and Comprehension -> Crafting Query/Prompt -> Reading and Comprehension -> -1,23
+Reading and Comprehension -> Crafting Query/Prompt -> Rejecting the results returned by supporting tools -> -1,9
+Reading and Comprehension -> Crafting Query/Prompt -> Refining the results returned by supporting tools -> -1,8
+Reading and Comprehension -> Crafting Query/Prompt -> Editing Query/Prompt -> -1,9
+Reading and Comprehension -> Crafting Query/Prompt -> Configuration -> -1,8
+Reading and Comprehension -> Crafting Query/Prompt -> Editing Existing Code -> -1,19
+Reading and Comprehension -> Executing the Code -> -1,49
+Reading and Comprehension -> Executing the Code -> Writing New Code -> -1,9
+Reading and Comprehension -> Executing the Code -> Crafting Query/Prompt -> -1,11
+Reading and Comprehension -> Executing the Code -> Accepting the results returned by supporting tools -> -1,11
+Reading and Comprehension -> Executing the Code -> Executing the Code -> -1,14
+Reading and Comprehension -> Executing the Code -> Editing Existing Code -> -1,11
+Reading and Comprehension -> Waiting -> -1,31
+Reading and Comprehension -> Accepting the results returned by supporting tools -> -1,46
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Writing New Code -> -1,16
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Crafting Query/Prompt -> -1,17
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> -1,20
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> Crafting Query/Prompt -> -1,7
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Configuration -> -1,7
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> Accepting the results returned by supporting tools -> -1,7
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> Editing Existing Code -> -1,7
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Executing the Code -> Reading and Comprehension -> -1,8
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Waiting -> -1,9
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Accepting the results returned by supporting tools -> -1,22
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Running Tests -> -1,10
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Reading and Comprehension -> -1,18
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Rejecting the results returned by supporting tools -> -1,7
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Editing Query/Prompt -> -1,8
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Watching Program Status -> -1,8
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Refining the results returned by supporting tools -> -1,11
+Reading and Comprehension -> Accepting the results returned by supporting tools -> Editing Existing Code -> -1,18
+Reading and Comprehension -> Running Tests -> -1,16
+Reading and Comprehension -> Reading and Comprehension -> -1,50
+Reading and Comprehension -> Rejecting the results returned by supporting tools -> -1,19
+Reading and Comprehension -> Rejecting the results returned by supporting tools -> Executing the Code -> -1,7
+Reading and Comprehension -> Editing Query/Prompt -> -1,23
+Reading and Comprehension -> Watching Program Status -> -1,15
+Reading and Comprehension -> Configuration -> -1,22
+Reading and Comprehension -> Configuration -> Crafting Query/Prompt -> -1,9
+Reading and Comprehension -> Configuration -> Executing the Code -> -1,12
+Reading and Comprehension -> Configuration -> Reading and Comprehension -> -1,12
+Reading and Comprehension -> Configuration -> Accepting the results returned by supporting tools -> -1,11
+Reading and Comprehension -> Configuration -> Accepting the results returned by supporting tools -> Executing the Code -> -1,7
+Reading and Comprehension -> Configuration -> Configuration -> -1,8
+Reading and Comprehension -> Configuration -> Editing Existing Code -> -1,10
+Reading and Comprehension -> Refining the results returned by supporting tools -> -1,23
+Reading and Comprehension -> Editing Existing Code -> -1,39
+Reading and Comprehension -> Editing Existing Code -> Writing New Code -> -1,7
+Reading and Comprehension -> Editing Existing Code -> Crafting Query/Prompt -> -1,7
+Reading and Comprehension -> Editing Existing Code -> Executing the Code -> -1,9
+Reading and Comprehension -> Editing Existing Code -> Accepting the results returned by supporting tools -> -1,10
+Reading and Comprehension -> Editing Existing Code -> Editing Existing Code -> -1,10
+Reading and Comprehension -> Editing Existing Code -> Reading and Comprehension -> -1,7
+Configuration -> -1,30
+Configuration -> Writing New Code -> -1,13
+Configuration -> Writing New Code -> Executing the Code -> -1,7
+Configuration -> Executing the Code -> -1,13
+Configuration -> Accepting the results returned by supporting tools -> -1,13
+Configuration -> Watching Program Status -> -1,7
+Configuration -> Configuration -> -1,10
+Crafting Query/Prompt -> -1,48
+Crafting Query/Prompt -> Crafting Query/Prompt -> -1,24
+Crafting Query/Prompt -> Executing the Code -> -1,25
+Crafting Query/Prompt -> Accepting the results returned by supporting tools -> -1,23
+Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Crafting Query/Prompt -> -1,10
+Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Executing the Code -> -1,10
+Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Accepting the results returned by supporting tools -> -1,13
+Crafting Query/Prompt -> Accepting the results returned by supporting tools -> Reading and Comprehension -> -1,10
+Crafting Query/Prompt -> Reading and Comprehension -> -1,25
+Crafting Query/Prompt -> Rejecting the results returned by supporting tools -> -1,10
+Crafting Query/Prompt -> Refining the results returned by supporting tools -> -1,9
+Accepting the results returned by supporting tools -> -1,52
+Accepting the results returned by supporting tools -> Writing New Code -> -1,17
+Accepting the results returned by supporting tools -> Crafting Query/Prompt -> -1,18
+Accepting the results returned by supporting tools -> Executing the Code -> -1,21
+Accepting the results returned by supporting tools -> Accepting the results returned by supporting tools -> -1,24
+Accepting the results returned by supporting tools -> Reading and Comprehension -> -1,20
+Editing Query/Prompt -> -1,24
+Executing the Code -> -1,52
+Running Tests -> -1,18
+Watching Program Status -> -1,16
+Writing New Code -> -1,45
+Writing New Code -> Executing the Code -> -1,14
+Writing New Code -> Accepting the results returned by supporting tools -> -1,10
+Writing New Code -> Watching Program Status -> -1,7
+Waiting -> -1,37
+Rejecting the results returned by supporting tools -> -1,20
+Refining the results returned by supporting tools -> -1,26
