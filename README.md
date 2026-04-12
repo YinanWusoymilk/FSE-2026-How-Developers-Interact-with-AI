@@ -1,14 +1,31 @@
-# fse-developer-AI-Interaction
+# FSE-developer-AI-Interaction-Replication-Package
 
-This repository is the **replication package** for the FSE-submitted paper:  
-**"How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior"**
+## Paper Information
+ 
+**Title:** How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior
+ 
+**Authors:**
+- Yinan Wu — Department of Computer Science, North Carolina State University, USA
+- Ze Shi Li — School of Computer Science, University of Oklahoma, USA
+- Kathryn Thomasset Stolee — Department of Computer Science, North Carolina State University, USA 
+- Bowen Xu *(Corresponding Author)* — Department of Computer Science, North Carolina State University, USA 
 
-This repository provides selected materials and data analysis from our study, including the annotation tool, surveys, experiment results, and analyses for each research question (RQ1–RQ3).
-
-Please note that data containing personally identifiable information (PII) collected from participants are not included in this package due to privacy considerations and restrictions imposed by our Institutional Review Board (IRB).
-
+**Venue:** ACM International Conference on the Foundations of Software Engineering (FSE 2026)
+ 
 ---
-
+## Artifact Overview
+ 
+This repository is the **replication package** for the above FSE 2026 accepted paper. It provides the materials, tools, and data needed to understand and reproduce the main results of our study, in which we conducted a mixed-methods user study with 76 developers to model developer programming behavior when interacting with AI assistants.
+ 
+The artifact includes:
+- The **annotation tool** used by participants to label their intentions, actions, supporting tools, and emotions from screen recordings.
+- The **pre-survey and post-survey** instruments used for data collection.
+- The **experiment setup** materials, including task descriptions and interview question bank.
+- **Processed results and analysis scripts** for all three research questions (RQ1–RQ3).
+ 
+> **Note:** Data containing personally identifiable information (PII) from participants is **not** included in this package due to privacy considerations and restrictions imposed by our Institutional Review Board (IRB). All shared results have been anonymized.
+ 
+---
 
 ## Repository Structure
 
