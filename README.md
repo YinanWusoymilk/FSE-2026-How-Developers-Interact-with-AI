@@ -86,5 +86,10 @@ The artifact includes:
 
   - STGT Findings Analysis: presents the higher-level analytic synthesis.
 
+---
 
-
+### 8. FSE26-Camera-Ready
+- Contains the camera-ready deliverables for the paper:
+  - **FSE26-Paper-Developers-AI-Interaction.pdf** — the camera-ready paper.
+  - **FSE26-Slides-Developers-AI-Interaction.pdf** — the conference presentation slides.
+  - **FSE26-Poster-Developers-AI-Interaction.pdf** — the conference poster.
